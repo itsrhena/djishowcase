@@ -1,0 +1,10 @@
+/
+  Cache-Control: no-cache
+/index.html
+  Cache-Control: no-cache
+/styles/*
+  Cache-Control: no-cache
+/scripts/*
+  Cache-Control: no-cache
+/assets/*
+  Cache-Control: no-cache

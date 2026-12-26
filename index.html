@@ -1,64 +1,164 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101315">
     <title>DJI Mini 4 Pro</title>
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
-      rel="stylesheet"
-      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
-      crossorigin="anonymous"
-    />
-
-    <style>
-      body {
-        margin: 0;
-        padding: 0;
-        font-family: "Poppins", sans-serif;
-        background-color: #f5f6f7;
-      }
-    </style>
+    <link rel="stylesheet" href="styles/showcase.css?v=9d413c50c811">
+    <link rel="stylesheet" href="styles/product-viewer.css?v=eb5794c94e34">
+    <link rel="stylesheet" href="styles/lightcut.css?v=2d19b2e9eb5c">
+    <script src="scripts/showcase.js?v=9e63842ad216" defer></script>
+    <script src="scripts/lightcut.js?v=2c2def2099f6" defer></script>
+    <script src="scripts/scroll-entrance.js?v=056c6e072bbd" defer></script>
+    <script src="scripts/product-viewer.bundle.js?v=6a037a78304a" defer></script>
   </head>
-
   <body>
-    <header class="position-absolute top-0 start-0 p-2">
-      <img
-        src="djilogo.png"
-        alt="DJI Logo"
-        style="width: 60px; height: auto; border-radius: 900px"
-      />
-    </header>
-    
-    <div class="container-fluid min-vh-100 d-flex flex-column flex-md-row px-0"
-         style="background: linear-gradient(115deg, #3e3e3e 0%, #5b5b5b 45%, #dfe3e6 100%);">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="header-inner shell">
+        <a class="brand" href="#overview" aria-label="DJI Mini 4 Pro overview">
+          <img src="assets/images/dji-logo-white.png" alt="DJI" width="175" height="108">
+        </a>
+        <nav class="main-nav" aria-label="Main navigation">
+          <a href="#overview" aria-current="location">Overview</a>
+          <a href="#product-visualization">Features & Specs</a>
+          <a href="#lightcut">Intelligent features</a>
+          <a href="#about">About</a>
+        </nav>
 
-      <div class="col d-flex flex-column justify-content-center text-white px-1 px-md-5 position-relative z-2">
-        <div class="mt-5">
-          <div class="text-center ">
-            <h1 class="display-3 fw-semibold mb-0">
-              D<small>JI</small> M<small>ini</small> 4 P<small>ro</small>
-            </h1>
-            <h3 class="display-6 fw-medium mb-5 text-white text-opacity-50">Mini to the Max </h3>  
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="overview" aria-labelledby="product-title">
+        <img class="hero-poster" src="assets//dji-dark-poster.png" alt="" aria-hidden="true">
+        <video class="hero-background" muted playsinline loop preload="metadata" aria-hidden="true">
+          <source src="assets/video/dji-dark-landing.webm" type="video/webm">
+          <source src="assets/video/dji-dark-landing.mp4" type="video/mp4">
+        </video>
+        <div class="hero-main shell">
+          <div class="hero-copy">
+            <h1 id="product-title">Mini 4 <em>Pro</em></h1>
+            <p class="hero-tagline">Mini to the Max.</p>
+            <p class="hero-description">A compact aerial camera drone with 4K HDR video and omnidirectional obstacle sensing.</p>
+            <div class="hero-actions">
+              <a class="button button-light" href="#specifications">Explore features</a>
+            </div>
           </div>
-          <ul
-            class="ps-5 fs-5 lh-base"
-            style="font-family: 'Roboto', sans-serif; color: #e0e0e0">
-            <li class="mb-2">Ultra-Light & Foldable | Less Than 249 g</li>
-            <li class="mb-2">Omnidirectional Active Obstacle Sensing</li>
-            <li class="mb-2">Intelligent Features: Focus Track | Waypoint Flight / Hyperlapse</li>    
-            <li class="mb-2">4K100fps | HDR Video | 48MP Photo | True Vertical Shooting</li>           
-            <li class="mb-2">34-Min Flight Time</li>
-            <li class="mb-2">Flagship 20km FHD Video Transmission</li>
-          </ul>
+        </div>
+      </section>
+
+      <section class="product-lab" id="product-visualization" aria-labelledby="visualization-title">
+        <div class="shell">
+          <div class="lab-heading" id="features" data-scroll-reveal>
+            <h2 id="visualization-title">Features and Specs</h2>
+            <p class="section-intro">Drag the model to inspect it from different angles. Select a callout to view its details.</p>
+          </div>
+          <div class="lab-console" id="specifications" aria-label="Interactive product features and specifications">
+            <div class="viewer-stage">
+              <div class="viewer-scene">
+                <div class="viewer-grid" aria-hidden="true"></div>
+                <div class="viewer-canvas"></div>
+                <svg class="viewer-leaders" aria-hidden="true" preserveAspectRatio="none">
+                  <g data-leader="camera"><path/><circle class="leader-point" r="4"/><g class="leader-tag"><circle r="12"/><text>01</text></g></g>
+                  <g data-leader="sensing"><path/><circle class="leader-point" r="4"/><g class="leader-tag"><circle r="12"/><text>02</text></g></g>
+                  <g data-leader="design"><path/><circle class="leader-point" r="4"/><g class="leader-tag"><circle r="12"/><text>03</text></g></g>
+                  <g data-leader="flight"><path/><circle class="leader-point" r="4"/><g class="leader-tag"><circle r="12"/><text>04</text></g></g>
+                </svg>
+              </div>
+              <div class="viewer-callouts" aria-label="Features and specifications">
+                <button class="viewer-callout callout-camera" type="button" data-view-feature="camera" aria-pressed="true">
+                 <strong>Camera system</strong><span class="callout-spec">48 MP · 4K/100 fps</span>
+                </button>
+                <button class="viewer-callout callout-sensing" type="button" data-view-feature="sensing" aria-pressed="false">
+                  <strong>Obstacle sensing</strong><span class="callout-spec">Omnidirectional vision</span>
+                </button>
+                <button class="viewer-callout callout-design" type="button" data-view-feature="design" aria-pressed="false">
+                  <strong>Folding airframe</strong><span class="callout-spec">Under 249 g</span>
+                </button>
+                <button class="viewer-callout callout-flight" type="button" data-view-feature="flight" aria-pressed="false">
+                  <strong>Flight system</strong><span class="callout-spec">Up to 34 min · 20 km FHD link</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="lightcut" id="lightcut" aria-labelledby="lightcut-title">
+        <div class="shell">
+          <div class="lightcut-heading" data-scroll-reveal>
+            <div>
+              <h2 id="lightcut-title">Edit with LightCut</h2>
+            </div>
+            <p class="lightcut-intro">LightCut supports wireless connection and intelligent recognition of composition and flight routes, so you can edit quickly and generate eye-catching videos with one tap. By blending imported footage from ActiveTrack, MasterShots, and QuickShots, the app automatically matches sound effects and exclusive templates for quick, high-quality video production. Plus, there is no need to download footage during the editing process, saving storage space on your smartphone.</p>
+          </div>
+          <div class="lightcut-features">
+            <article class="lightcut-feature lightcut-feature-lead" data-scroll-reveal>
+              <div class="lightcut-media">
+                <video playsinline muted loop preload="none" poster="assets/video/lightcut/one-tap-editing.jpg" aria-label="One-tap editing demonstration">
+                  <source src="assets/video/lightcut/one-tap-editing.mp4" type="video/mp4">
+                  <source src="assets/video/lightcut/one-tap-editing.webm" type="video/webm">
+                </video>
+              </div>
+              <div class="lightcut-feature-copy">
+                <h3>One-tap editing</h3>
+                <p>Uses AI technology to identify content types and themes, and then select highlight moments with smooth camera movement and exceptional composition to generate an effortlessly cinematic video. You can also easily create masterpieces using tailored settings for ActiveTrack, MasterShots, and QuickShots, enjoying efficient shooting and editing at once.</p>
+              </div>
+            </article>
+            <article class="lightcut-feature" data-scroll-reveal>
+              <div class="lightcut-media">
+                <video playsinline muted loop preload="none" poster="assets/video/lightcut/intelligent-sound-effects.jpg" aria-label="Intelligent sound effects demonstration">
+                  <source src="assets/video/lightcut/intelligent-sound-effects.mp4" type="video/mp4">
+                  <source src="assets/video/lightcut/intelligent-sound-effects.webm" type="video/webm">
+                </video>
+              </div>
+              <div class="lightcut-feature-copy">
+                <h3>Intelligent sound effects</h3>
+                <p>Generates immersive sound effects based on your video content in real-time, bringing your aerial creation to life by shifting from “silent” to “vibrant.”</p>
+              </div>
+            </article>
+            <article class="lightcut-feature" data-scroll-reveal>
+              <div class="lightcut-media">
+                <video playsinline muted loop preload="none" poster="assets/video/lightcut/aerial-shot-templates.jpg" aria-label="Aerial shot templates demonstration">
+                  <source src="assets/video/lightcut/aerial-shot-templates.mp4" type="video/mp4">
+                  <source src="assets/video/lightcut/aerial-shot-templates.webm" type="video/webm">
+                </video>
+              </div>
+              <div class="lightcut-feature-copy">
+                <h3>Countless aerial shot templates</h3>
+                <p>Offers extensive aerial shot templates, including nature, cityscape, tilt-shift effect, and more. Import your aerial footage to create stunning videos with minimal effort.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="closing-note" id="about" aria-labelledby="closing-title">
+        <div class="shell closing-inner">
+          <div class="closing-content" data-scroll-reveal>
+            <h2 id="closing-title">Made to go further.</h2>
+            <p>From a compact folding airframe to automated shooting modes, the Mini 4 Pro brings a range of aerial perspectives into a portable design. Plan each flight around local rules and conditions.</p>
+            <a class="closing-link" href="https://www.dji.com/mini-4-pro">Explore the official product page</a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <dialog class="feature-dialog" aria-labelledby="feature-dialog-title">
+      <div class="dialog-content">
+        <button class="dialog-close" type="button" aria-label="Close feature details">×</button>
+        <img class="dialog-image" alt="" width="800" height="450">
+        <div class="dialog-copy">
+          <p class="eyebrow" id="feature-dialog-category"></p>
+          <h3 id="feature-dialog-title"></h3>
+          <p id="feature-dialog-description"></p>
+          <p class="dialog-spec" id="feature-dialog-spec"></p>
         </div>
       </div>
-
-      <div class="col d-flex align-items-center justify-content-center position-relative px-1 px-md-5">
-        <img src="dji.png" class="img-fluid rounded-5 shadow w-auto" alt="DJI Mini 4 Pro Drone"/>         
-      </div>
-    </div>
-
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    </dialog>
+    <footer class="site-footer shell">
+      <span>Disclaimer: This website is for educational purposes only. All photos and information used belong to the rightful owner.</span>
+    </footer>
   </body>
 </html>
