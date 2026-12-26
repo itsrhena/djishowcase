@@ -54,6 +54,9 @@ button, a { -webkit-tap-highlight-color: transparent; }
   backdrop-filter: blur(18px);
 }
 .header-inner {
+  width: 100%;
+  margin: 0;
+  padding-inline: clamp(16px, 2vw, 32px) var(--gutter);
   height: 76px;
   display: flex;
   align-items: center;
